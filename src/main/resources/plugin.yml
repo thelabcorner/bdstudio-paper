@@ -1,0 +1,11 @@
+name: BDStudioPaper
+version: 1.0.0
+main: dev.fieldlab.bdstudio.BDStudioPlugin
+api-version: '1.21'
+commands:
+  bdstudio:
+    description: Load and manage BDStudio structures
+    usage: /bdstudio <load|remove|list> [id|file]
+    permission: bdstudio.admin
+permissions:
+  bdstudio.admin: { default: op }
