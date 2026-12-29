@@ -1,6 +1,6 @@
 # BDStudio Paper
 
-A standalone Paper plugin and Java pairing library for importing BDStudio `.bdstudio` files. It does not depend on STEMCraft. Source uses Paper 1.21.4 / Java 21.
+A standalone Paper plugin and Java pairing library for importing BDStudio `.bdstudio` files. It does not depend on STEMCraft. Source uses Paper 26.3 / Java 25.
 
 ## Build
 
@@ -8,7 +8,7 @@ A standalone Paper plugin and Java pairing library for importing BDStudio `.bdst
 gradle clean build
 ```
 
-Copy `build/libs/bdstudio-paper-1.0.0.jar` to a Paper 1.21.4+ server's `plugins` directory. Put `.bdstudio` files in `plugins/BDStudioPaper/models/` and run `/bdstudio load model.bdstudio [pair-id]`. `/bdstudio list` and `/bdstudio remove <pair-id>` manage loaded pairs. Plugin shutdown removes its tagged entities; loaded entities are indexed again after startup.
+Copy `build/libs/bdstudio-paper-1.0.0.jar` to a Paper 26.3+ server's `plugins` directory. Put `.bdstudio` files in `plugins/BDStudioPaper/models/` and run `/bdstudio load model.bdstudio [pair-id]`. `/bdstudio list` and `/bdstudio remove <pair-id>` manage loaded pairs. Plugin shutdown removes its tagged entities; loaded entities are indexed again after startup.
 
 ## Format handling
 
